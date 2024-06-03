@@ -62,3 +62,25 @@ Sociology|soc
 Spanish|spa
 Statistics|stat
 Urdu|urdu
+
+# Paper Type IDs
+Paper Type|ID
+--|--
+All|all
+Question Paper|qp
+Paper 1|p1
+Paper 2|p2
+Section 1|s1
+Section 2|s2
+Critical Reading|cr
+RUAE|ru
+Reading|re
+Listening|li
+Directed Writing|dw
+Writing|wr
+Global Issues and Geographical Skills|gg
+Physical and Human Environments|ph
+British, European and World History|bw
+Scottish History|sh
+Analysis of Media Content|am
+The Role of Media|rm
