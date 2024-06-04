@@ -1,4 +1,4 @@
-* [[Usage]]
+## [[Usage]]
   * [Homepage & Setup](https://github.com/elecarno/ppv-course-packages/wiki/Usage#homepage--setup)
     * [Package List & Loading Packages](https://github.com/elecarno/ppv-course-packages/wiki/Usage#package-list--loading-packages)
       *[Selecting a Paper to View](https://github.com/elecarno/ppv-course-packages/wiki/Usage#selecting-a-paper-to-view)
