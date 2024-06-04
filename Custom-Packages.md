@@ -30,4 +30,25 @@ Each year folder then contains the papers for their respective exam diet. These 
 
 Where:
 - `[Course ID]` is the unique PPV identifier code for the course, a full list of these identifiers can be found in: [[PPV IDs]].
-- `[Level]` is the level code as described in the [Structure](##Structure) section above. 
+- `[Level]` is the level code as described in the [Structure](#Structure) section above.
+- `[Year]` is the year of the paper. This should correspond to the year folder it is placed within.
+- `[Paper Type]` is a PPV paper type code that identifies the proper name of the exam paper (i.e: "Question Paper", "Listening"). The list of valid codes can be found in [[PPV IDs]].
+- `[Document Type]` is an optional prefix that is used to denote the Marking Instructions (in which case it would be `mi`) or Supplementary Sheet for a paper (in which case it would be `sp`).
+
+### Examples
+The files for the papers of the 2022 Higher Graphic Communication exam are named as follows:
+
+- Question Paper -> `grc_nh_2022_qp.pdf`
+- Marking Instructions -> `grc_nh_2022_qp_mi.pdf`
+- Supplementary Sheets -> `grc_nh_2022_qp_sp.pdf`
+
+In the case of a subject where there are multiple papers, the same rules still apply - and the prefix `[Document Type]` system allows these papers to be differentiated and grouped through naming convenction only. For the 2022 Higher Chemistry exam this is as follows:
+
+**For Paper 1:**
+- Question Paper -> `chem_nh_2022_p1.pdf`
+- Marking Instructions -> `chem_nh_2022_p1_mi.pdf`
+
+**For Paper 2:**
+- Question Paper -> `chem_nh_2022_p2.pdf`
+- Marking Instructions -> `chem_nh_2022_p2_mi.pdf`
+
