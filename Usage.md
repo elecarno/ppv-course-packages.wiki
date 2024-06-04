@@ -1,5 +1,3 @@
-***
-
 # Homepage & Setup
 
 ![ppv_home](https://github.com/elecarno/ppv-course-packages/assets/54546385/f99890f6-28bc-4245-8aab-bd998abc3c05)
