@@ -171,4 +171,8 @@ Contained within the PPV Course Packages repository source code (`github.com/ele
 ## Sorting the PDFs
 In a folder with the `pdf_softer.py` script, create a new folder named with the Course ID ([[PPV IDs]]) of the course you intend of package. Next, within the script edit the `directory` variable at the top (line 3) so that it is assigned the same Course ID, e.g: `directory = "grc"` (Graphic Communication).
 
-Within the Course ID named folder, place all of the original `.pdf` files of the papers that you will be packaging.
+Within the Course ID named folder, place all of the original `.pdf` files of the papers that you will be packaging. It is advisable that you keep the original filenames as the script is designed to detect SQA naming conventions and convert the filenames to the PPV system. Once the folder contains all the files you wish to package, the script can be run. If any files are leftover (i.e: not sorted into the file structure) then they likely were not detected correctly and must be sorted manually. It is also advisable that you check through the package to ensure all files are named correctly.
+
+After sorting the package file structure, the `package_json_parser.py` script can be used to generate the `package_data.json` file for the package. Similarly to the `pdf_sorter.py` script, look for the `root_dir` variable (line 28) and set it to the Course ID of your package, e.g: `root_dir = "./grc". The script can then be run and the resulting file checked for any errors that may need to be manually corrected.
+
+Once you have verified the validity of the file structure, file names, and the contents of the `package_data.json` file, the package folder can be compressed into `.zip` format and loaded into the Past Paper Viewer. 
