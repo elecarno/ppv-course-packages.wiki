@@ -54,3 +54,113 @@ In the case of a subject where there are multiple papers, the same rules still a
 - Question Paper -> `chem_nh_2022_p2.pdf`
 - Marking Instructions -> `chem_nh_2022_p2_mi.pdf`
 
+## Package Data
+Also contained directly within the package (alongside the level folders) is a `.json` file called `package_data.json`. This file contains information on the structure of the package so that it can be correctly by the Past Paper Viewer.
+
+**Underlying Structure**
+```json
+{
+    "course": "[Course ID]",
+    "data": {
+        "[Level]": [
+            { "[Paper 1]" }
+            { "[Paper 2]" }
+        ]
+    }
+}
+```
+
+Where:
+- `[Course ID]` is the unique PPV identifier code for the course, a full list of these identifiers can be found in: [[PPV IDs]].
+- `[Level]` is the level code as described in the [Structure](#Structure) section above.
+
+The `[Level]` keys are defined as an array of objects that each contain the data for a single paper. This is structured as follows:
+```json
+{
+    "name": "[file name without .pdf extension]"
+    "path": "[full path of file relative to base directory]"
+    "mi": {
+        "name": "[file name without .pdf extension]"
+        "path": "[full path of file relative to base directory]"
+    }
+    "sp": {
+        "name": "[file name without .pdf extension]"
+        "path": "[full path of file relative to base directory]"
+    }
+}
+```
+
+In this case "`file`" refers to the `.pdf` file of the question paper, marking instructions, or supplementary sheet as appropriate.
+File paths are generated with the Window's style which uses `\\` to separate directories, however the package should also function using the `/` standard.
+
+### Examples
+**Example of Paper Object** - Taken from the Graphics Course Package (`grc.zip`)
+```json
+{
+    "name": "grc_n5_2023_qp",
+    "path": "n5\\2023\\grc_n5_2023_qp.PDF",
+    "mi": {
+        "name": "grc_n5_2023_qp_mi",
+        "path": "n5\\2023\\grc_n5_2023_qp_mi.PDF"
+    },
+    "sp": {
+        "name": "grc_n5_2023_qp_sp",
+        "path": "n5\\2023\\grc_n5_2023_qp_sp.pdf"
+    }
+}
+```
+
+**Example of a `package-data.json` containing a full National 5 level structure** - Taken from the Graphics Course Package (`grc.zip`)
+```json
+{
+    "course": "grc",
+    "data": {
+        "n5": {
+            "2018": [
+                {
+                    "name": "grc_n5_2018_qp",
+                    "path": "n5\\2018\\grc_n5_2018_qp.PDF",
+                    "mi": {
+                        "name": "grc_n5_2018_qp_mi",
+                        "path": "n5\\2018\\grc_n5_2018_qp_mi.PDF"
+                    }
+                }
+            ],
+            "2019": [
+                {
+                    "name": "grc_n5_2019_qp",
+                    "path": "n5\\2019\\grc_n5_2019_qp.PDF",
+                    "mi": {
+                        "name": "grc_n5_2019_qp_mi",
+                        "path": "n5\\2019\\grc_n5_2019_qp_mi.PDF"
+                    }
+                }
+            ],
+            "2022": [
+                {
+                    "name": "grc_n5_2022_qp",
+                    "path": "n5\\2022\\grc_n5_2022_qp.PDF",
+                    "mi": {
+                        "name": "grc_n5_2022_qp_mi",
+                        "path": "n5\\2022\\grc_n5_2022_qp_mi.PDF"
+                    }
+                }
+            ],
+            "2023": [
+                {
+                    "name": "grc_n5_2023_qp",
+                    "path": "n5\\2023\\grc_n5_2023_qp.PDF",
+                    "mi": {
+                        "name": "grc_n5_2023_qp_mi",
+                        "path": "n5\\2023\\grc_n5_2023_qp_mi.PDF"
+                    },
+                    "sp": {
+                        "name": "grc_n5_2023_qp_sp",
+                        "path": "n5\\2023\\grc_n5_2023_qp_sp.pdf"
+                    }
+                }
+            ]
+        }
+    }
+}
+```
