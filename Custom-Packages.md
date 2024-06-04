@@ -164,3 +164,11 @@ File paths are generated with the Window's style which uses `\\` to separate dir
     }
 }
 ```
+
+# Assisted Package Generation
+Contained within the PPV Course Packages repository source code (`github.com/elecarno/ppv-course-packages`) are two Python scripts that can be used to quickly generate a course package.
+
+## Sorting the PDFs
+In a folder with the `pdf_softer.py` script, create a new folder named with the Course ID ([[PPV IDs]]) of the course you intend of package. Next, within the script edit the `directory` variable at the top (line 3) so that it is assigned the same Course ID, e.g: `directory = "grc"` (Graphic Communication).
+
+Within the Course ID named folder, place all of the original `.pdf` files of the papers that you will be packaging.
