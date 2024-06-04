@@ -40,7 +40,9 @@ The files for the papers of the 2022 Higher Graphic Communication exam are named
 
 - Question Paper -> `grc_nh_2022_qp.pdf`
 - Marking Instructions -> `grc_nh_2022_qp_mi.pdf`
-- Supplementary Sheets -> `grc_nh_2022_qp_sp.pdf`
+- Supplementary Sheet -> `grc_nh_2022_qp_sp.pdf`
+
+If a paper contains more than one supplmentary sheet, these must be collated into one `.pdf` file and named according to the system as shown above. One example of this may be the Higher Geography papers.
 
 In the case of a subject where there are multiple papers, the same rules still apply - and the prefix `[Document Type]` system allows these papers to be differentiated and grouped through naming convenction only. For the 2022 Higher Chemistry exam this is as follows:
 
