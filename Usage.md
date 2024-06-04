@@ -19,6 +19,8 @@ Upon selection and opening of the package using the file dialogue, the package s
 
 The number below the name of the package indicates how many papers are contained within the package (a single 'paper' in this case is defined as a complete set of a question paper, marking instructions, and supplementary sheet if applicable).
 
+On Windows, loaded course packages are stored in `%AppData%/Roaming/past_paper_viewer/LoadedPackages`
+
 ### Selecting a Paper to View
 Once a course is loaded, you may view a paper by selecting the course from the Package List, whereby you will be prompted to select a level (National 5, Higher, or Advanced Higher), and from there prompted to select a year, and finally which paper you would like to view within that year.
 
