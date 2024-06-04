@@ -1,6 +1,6 @@
 Welcome to the Past Paper Viewer documentation.
 
-# Table of Contents
+## Table of Contents
 ### [[Usage]] - How to setup and use the Past Paper Viewer
 * [Homepage & Setup](https://github.com/elecarno/ppv-course-packages/wiki/Usage#homepage--setup)
   * [Package List & Loading Packages](https://github.com/elecarno/ppv-course-packages/wiki/Usage#package-list--loading-packages)
