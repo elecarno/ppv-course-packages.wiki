@@ -11,7 +11,7 @@ Courses are loaded into the application using a package system, the Package List
 
 To load a course into the application, first download a course package from the official [releases page](https://github.com/elecarno/ppv-course-packages/releases). See [[Custom Packages]] for information on creating your own package or using packages from alternative sources.
 
-Once you have downloaded a package, select the button entitled `Load Course Package`. This will open a file selection prompt where you can navigate to the location of your downloaded package and select it. The course package loader will only accept zip files. Do not change the name of the package zip file or it will not work (packages must be named according to their respective [[PPV Course ID|PPV Course IDs]]).
+Once you have downloaded a package, select the button entitled `Load Course Package`. This will open a file selection prompt where you can navigate to the location of your downloaded package and select it. The course package loader will only accept zip files. Do not change the name of the package zip file or it will not work (packages must be named according to their respective [[PPV Course ID|PPV IDs]]).
 
 Upon selection and opening of the package using the file dialogue, the package should appear in the list as shown below. This may take a few seconds. If the package does not appear, then the application may need to be restarted. If the package still does not appear, then it may have been formatted incorrectly and will not work without corrections (to learn about how to correct or adjust packages, see [[Custom Packages]]).
 
